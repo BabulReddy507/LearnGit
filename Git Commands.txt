@@ -1,0 +1,30 @@
+Git Commands
+-------------
+Getting & Creating Projects
+------------------------------
+git init: Initializes a new local Git repository in the current directory.
+
+git clone <repository_url>: Creates a local working copy of an existing remote repository. 
+
+Basic Workflow (Stage & Commit)
+
+git status: Shows the current state of the working directory and staging area, indicating which files are untracked, modified, or staged.
+git add <file>: Adds a specific file to the staging area. Use git add . to stage all new and modified files.
+git commit -m "[message]": Records the staged changes as a new commit with a descriptive message.
+git diff: Shows the differences between unstaged changes in your working directory and the last commit.
+git log: Displays the chronological commit history for the current branch. 
+Branching & Merging
+git branch: Lists all local branches in your repository.
+git branch <branch_name>: Creates a new branch.
+git checkout <branch_name>: Switches to an existing branch. Use git checkout -b <new_branch_name> to create and switch to a new branch simultaneously.
+git merge <branch_name>: Combines the changes from the specified branch into your current active branch.
+git stash: Temporarily shelves changes in a dirty working directory to a separate storage, allowing you to work on something else with a clean directory. 
+Sharing & Updating Projects
+git remote add <name> <url>: Connects a local repository to a remote repository (commonly named origin).
+git push <remote_name> <branch_name>: Uploads local commits to the remote repository.
+git pull: Fetches changes from the remote repository and integrates (merges) them into the current local branch.
+git fetch: Downloads objects and references from a remote repository but does not merge them into your current branch, allowing you to review changes first. 
+Configuration & Help
+git config --global user.name "[your_name]": Sets your username for all repositories on your system.
+git config --global user.email "[your_email]": Sets your email address for all repositories on your system.
+git help <command>: Displays documentation for a specific Git command. 
